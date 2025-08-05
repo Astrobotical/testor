@@ -1,0 +1,13 @@
+nodes:
+  - id: start
+    type: string
+    value: "Hello Next.js + Flyde"
+  - id: upper
+    type: toUpper
+    input: start
+  - id: end
+    type: output
+    input: upper
+flow:
+  input: {}
+  output: end
